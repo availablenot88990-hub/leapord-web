@@ -1,0 +1,6 @@
+{
+  "name": "White Leopard",
+  "description": "White Leopard — Luxury casual menswear featuring tailored shirts, cargo pants, chinos, and streetwear essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
